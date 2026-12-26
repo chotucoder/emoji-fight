@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Oops! You're Offline</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="status">
+            <span class="status-dot"></span>
+            OFFLINE MODE
+        </div>
+
+        <h1>Oops! You're Offline</h1>
+
+        <p class="subtitle">
+            Looks like our internet connection took a break!
+        </p>
+
+        <!-- Two Man Emojis Fighting -->
+
+        <div class="battle-area">
+
+            <div class="fighter fighter-left">🐍</div>
+
+            <div class="vs">VS</div>
+
+            <div class="fighter fighter-right">🐉</div>
+
+            <div class="impact">💥</div>
+
+        </div>
+
+        <h2 id="message">Internet Battle in Progress!</h2>
+
+        <p class="description">
+            Our little fighters are trying to bring your connection back.
+        </p>
+
+        <!-- Loading Animation -->
+
+        <div class="loader">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <p class="loading-text" id="loadingText">
+            Trying to reconnect...
+        </p>
+
+        <!-- Network Status -->
+
+        <div class="network-card">
+
+            <div class="network-heading">
+                <span>NETWORK STATUS</span>
+                <strong id="networkStatus">DISCONNECTED</strong>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar"></div>
+            </div>
+
+        </div>
+
+        <p class="footer">
+            Don't worry. We'll be back when the connection returns.
+        </p>
+
+        <button onclick="checkConnection()">
+            Try Again ↻
+        </button>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
